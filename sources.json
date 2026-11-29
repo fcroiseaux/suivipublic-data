@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T06:30:00Z",
+  "updatedAt": "2026-11-29T06:13:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4307,6 +4307,24 @@
       "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html",
       "retrievedAt": "2026-11-28T06:16:00Z",
       "licence": "Licence du Sénat",
+      "format": "html"
+    },
+    "src-an-cr-2026-11-25-seance-1": {
+      "title": "Compte rendu intégral de la première séance du mercredi 25 novembre 2026",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mercredi-25-novembre-2026",
+      "retrievedAt": "2026-11-29T06:11:00Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-an-cr-2026-11-25-seance-2": {
+      "title": "Compte rendu intégral de la deuxième séance du mercredi 25 novembre 2026",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-mercredi-25-novembre-2026",
+      "retrievedAt": "2026-11-29T06:11:00Z",
+      "licence": "Licence Ouverte 1.0",
       "format": "html"
     }
   }
