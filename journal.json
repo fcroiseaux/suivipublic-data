@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T06:13:00Z",
+  "updatedAt": "2026-11-30T06:13:00Z",
   "entries": [
     {
       "id": "jrn-2026-11-20-01",
@@ -954,6 +954,14 @@
         "src-an-cr-2026-11-25-seance-1",
         "src-an-cr-2026-11-25-seance-2"
       ]
+    },
+    {
+      "id": "jrn-2026-11-30-01",
+      "date": "2026-11-30",
+      "kind": "ajout-source",
+      "target": "annonces.json",
+      "note": "Synthèse du 30 novembre 2026 (période de recherche : depuis le 29 novembre 2026, date de la dernière entrée du journal). Aucun changement relevé dans les fichiers de données. Tableaux extraits : aucun. Budget de l'État : le catalogue de la situation mensuelle de l'État sur data.economie.gouv.fr, consulté le 30 novembre 2026 à 6 h 05 UTC (jeu modifié le 27 novembre 2026 à 23 h 00 UTC), ne publie pas de situation à fin octobre 2026 ; sa dernière entrée de 2026 porte sur septembre ; l'adresse attendue du fichier d'octobre renvoie HTTP 403 ; la situation à fin septembre 2026, extraite le 22 novembre 2026, reste la dernière reprise dans la colonne execution de 2026. Projet de loi de finances de fin de gestion pour 2026 : aucune promulgation dans le flux JORF de la DILA (fichier du 29 novembre 2026, 20 h 50, Journal officiel n° 0279 du 29 novembre 2026) ni acte nouveau dans l'export des dossiers législatifs de l'Assemblée nationale (30 novembre 2026, 1 h 16 UTC) ; aucune décision du Conseil constitutionnel sur ce texte dans son flux (dernière publication le 27 novembre 2026) ; l'état B sera repris comme mouvement à la publication de la loi. Journal officiel du 29 novembre 2026 : aucun décret ni arrêté modifiant des crédits, aucun texte rattaché à l'une des huit mesures suivies. Chiffrages ajoutés : aucun. Aucun document déposé depuis le 26 novembre 2026 dans l'export des dossiers législatifs de l'Assemblée nationale ; flux des textes du Sénat : aucune mise en ligne depuis le 28 novembre 2026 à 2 h 03 UTC. Flux des publications de la Cour des comptes : une publication du 29 novembre 2026 (action de l'Union européenne en Nouvelle-Calédonie), dont l'intitulé ne désigne aucun texte, non retenue. Annonces ajoutées : aucune. Exécutif : index des discours publics de la DILA (fichier du 30 novembre 2026, 5 h 00 UTC) : aucune entrée mise en ligne après le 27 novembre 2026 ; la déclaration de Jean-Noël Barrot du 26 novembre 2026 sur la relation entre la France et les pays africains n'a pas été lue (vie-publique.fr, HTTP 503). Flux de la Présidence de la République : aucune publication depuis le 26 novembre 2026. Aucun compte rendu de Conseil des ministres publié depuis celui du 25 novembre 2026. Suites ajoutées : aucune ; aucun acte nouveau dans l'export des dossiers législatifs de l'Assemblée nationale pour les dossiers des cinq mesures dont l'état n'est ni « Mise en œuvre » ni « Abandon annoncé ». Résumés ajoutés : aucun, aucune nouvelle version adoptée relevée dans l'export des dossiers législatifs ni dans le flux des textes du Sénat ; les résumés des textes adoptés n° 372 à 378 restent reportés pour les motifs indiqués du 25 au 28 novembre 2026. Rattrapage : aucun résumé ajouté, le fichier a-relire/premiers-resumes-valides n'existant pas. Rattachements : aucun ; aucun scrutin de l'Assemblée nationale depuis le 26 novembre 2026 dans l'export des scrutins (29 novembre 2026, 23 h 26 UTC). Présidents des assemblées et présidents de groupe : aucun acteur passé en revue ce jour ; aucune séance publique à l'Assemblée nationale ni au Sénat les 28 et 29 novembre 2026, et aucun communiqué de presse du Sénat publié depuis le 27 novembre 2026 ; les 22 acteurs ont été passés en revue le 28 novembre 2026, aucun n'a de revue datant de plus de sept jours. Semaine du 30 novembre au 6 décembre 2026 : 0 acteur sur 22 passé en revue à ce jour ; prochaine revue complète au plus tard le 5 décembre 2026. Sources inaccessibles : vie-publique.fr (HTTP 503), Légifrance (HTTP 403), info.gouv.fr (HTTP 403), economie.gouv.fr (HTTP 403 sur l'adresse du fichier de la situation mensuelle).",
+      "sourceIds": []
     }
   ]
 }
