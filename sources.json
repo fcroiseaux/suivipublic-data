@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T06:20:00Z",
+  "updatedAt": "2026-12-02T06:17:10Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4342,6 +4342,15 @@
       "kind": "assemblee",
       "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-lundi-30-novembre-2026",
       "retrievedAt": "2026-12-01T06:07:00Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-an-cr-2026-12-01-seance-1": {
+      "title": "Compte rendu provisoire de la première séance du mardi 1er décembre 2026",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mardi-01-decembre-2026",
+      "retrievedAt": "2026-12-02T06:12:00Z",
       "licence": "Licence Ouverte 1.0",
       "format": "html"
     }
