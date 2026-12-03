@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T06:17:10Z",
+  "updatedAt": "2026-12-03T00:00:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4353,6 +4353,16 @@
       "retrievedAt": "2026-12-02T06:12:00Z",
       "licence": "Licence Ouverte 1.0",
       "format": "html"
+    },
+    "src-dgcl-repartition-competences-2025-07": {
+      "title": "Répartition des compétences entre les collectivités territoriales et l'État (tableau synthétique, actualisation de juillet 2025)",
+      "publisher": "Direction générale des collectivités locales",
+      "kind": "gouvernement",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/3.%20Animer%20les%20territoires/Tableau%20r%C3%A9paratition%20des%20comp%C3%A9tences_actualisation%20au%20220825.pdf",
+      "publishedOn": "2025-08-22",
+      "retrievedAt": "2026-12-02T20:41:00Z",
+      "licence": "Licence Ouverte 2.0",
+      "format": "pdf"
     }
   }
 }

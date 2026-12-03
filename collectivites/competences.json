@@ -1,0 +1,1087 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-03T00:00:00Z",
+  "themes": [
+    {
+      "key": "securite",
+      "label": "Sécurité",
+      "functions": [
+        "1"
+      ],
+      "banaticCodes": [
+        "7510",
+        "7520",
+        "7525",
+        "7582"
+      ],
+      "levels": [
+        {
+          "level": "commune",
+          "kind": "partagee",
+          "text": "Le maire est chargé de la police municipale, sous le contrôle administratif du représentant de l'État dans le département. La police municipale a pour objet d'assurer le bon ordre, la sûreté, la sécurité et la salubrité publiques.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 2212-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006390149",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 2212-2",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029946370",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "intercommunalite",
+          "kind": "partagee",
+          "text": "Le président d'une intercommunalité à fiscalité propre peut recruter un ou plusieurs agents de police municipale, à son initiative ou à la demande des maires de plusieurs communes membres.",
+          "articles": [
+            {
+              "code": "code-securite-interieure",
+              "number": "L. 512-2",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041411493",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "departement",
+          "kind": "partagee",
+          "text": "Chaque département a un service départemental d'incendie et de secours, établissement public chargé de la prévention, de la protection et de la lutte contre les incendies. Le département, les communes et les intercommunalités contribuent à son budget.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 1424-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044374544",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 1424-2",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044374325",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 1424-35",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051731596",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "etat",
+          "kind": "partagee",
+          "text": "L'État assure la sécurité sur l'ensemble du territoire : défense des institutions et des intérêts nationaux, respect des lois, maintien de la paix et de l'ordre publics, protection des personnes et des biens. Il associe à la politique de sécurité les collectivités territoriales et les intercommunalités.",
+          "articles": [
+            {
+              "code": "code-securite-interieure",
+              "number": "L. 111-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025504921",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ],
+          "missionCodes": [
+            "SB"
+          ]
+        }
+      ],
+      "stateService": {
+        "kind": "prefecture",
+        "missionCodes": [
+          "AB"
+        ]
+      },
+      "origin": "redaction",
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "key": "enseignement",
+      "label": "Écoles, collèges, lycées et formation",
+      "functions": [
+        "2"
+      ],
+      "banaticCodes": [
+        "5010",
+        "5015",
+        "5020",
+        "5025",
+        "5030",
+        "5045",
+        "5050"
+      ],
+      "levels": [
+        {
+          "level": "commune",
+          "kind": "transferable",
+          "text": "La commune a la charge des écoles publiques.",
+          "articles": [
+            {
+              "code": "code-education",
+              "number": "L. 212-4",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045293752",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "intercommunalite",
+          "kind": "transferable",
+          "text": "La communauté de communes peut exercer, à la place des communes, la construction, l'entretien et le fonctionnement d'équipements de l'enseignement préélémentaire et élémentaire d'intérêt communautaire.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 5214-16",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051459827",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": []
+        },
+        {
+          "level": "departement",
+          "kind": "exclusive",
+          "text": "Le département a la charge des collèges.",
+          "articles": [
+            {
+              "code": "code-education",
+              "number": "L. 213-2",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045293747",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "region",
+          "kind": "exclusive",
+          "text": "La région a la charge des lycées, des établissements d'éducation spéciale et des lycées professionnels maritimes. Elle est chargée de la politique régionale de formation professionnelle des jeunes et des adultes à la recherche d'un emploi ou d'une nouvelle orientation professionnelle.",
+          "articles": [
+            {
+              "code": "code-education",
+              "number": "L. 214-6",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038902139",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "code-education",
+              "number": "L. 214-12",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037386751",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "etat",
+          "kind": "exclusive",
+          "text": "L'éducation est un service public national dont l'État assure l'organisation et le fonctionnement. L'État définit les programmes nationaux, délivre les diplômes nationaux et recrute et gère les personnels dont il a la charge.",
+          "articles": [
+            {
+              "code": "code-education",
+              "number": "L. 211-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006524494",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ],
+          "missionCodes": [
+            "EC"
+          ]
+        }
+      ],
+      "stateService": {
+        "kind": "rectorat",
+        "missionCodes": [
+          "EC"
+        ]
+      },
+      "origin": "redaction",
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "key": "culture-sport",
+      "label": "Culture, sports et loisirs",
+      "functions": [
+        "3"
+      ],
+      "banaticCodes": [
+        "5000",
+        "5005",
+        "5035",
+        "5040",
+        "7540",
+        "7550"
+      ],
+      "levels": [
+        {
+          "level": "commune",
+          "kind": "partagee",
+          "text": "Les compétences en matière de culture et de sport sont partagées entre les communes, les départements et les régions.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 1111-4",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045215059",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "intercommunalite",
+          "kind": "transferable",
+          "text": "La communauté de communes et la communauté d'agglomération peuvent exercer la construction, l'entretien et le fonctionnement d'équipements culturels et sportifs d'intérêt communautaire.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 5214-16",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051459827",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 5216-5",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045210287",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "departement",
+          "kind": "partagee",
+          "text": "Le département exerce les compétences en matière de culture et de sport, partagées avec les communes et les régions.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 1111-4",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045215059",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "region",
+          "kind": "partagee",
+          "text": "La région exerce les compétences en matière de culture et de sport, partagées avec les communes et les départements.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 1111-4",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045215059",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "etat",
+          "kind": "partagee",
+          "text": "L'État contribue à la promotion et au développement des activités physiques et sportives, avec les collectivités territoriales, leurs groupements, les associations, les fédérations sportives et les entreprises.",
+          "articles": [
+            {
+              "code": "code-sport",
+              "number": "L. 100-2",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045293719",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ],
+          "missionCodes": [
+            "CB",
+            "SF"
+          ]
+        }
+      ],
+      "origin": "redaction",
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "key": "sante",
+      "label": "Santé",
+      "functions": [
+        "41"
+      ],
+      "banaticCodes": [
+        "3000",
+        "3005"
+      ],
+      "levels": [
+        {
+          "level": "departement",
+          "kind": "exclusive",
+          "text": "Le département exerce ses compétences de protection maternelle et infantile par le service départemental de protection maternelle et infantile.",
+          "articles": [
+            {
+              "code": "code-sante-publique",
+              "number": "L. 2112-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045137240",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "etat",
+          "kind": "exclusive",
+          "text": "La politique de santé relève de la responsabilité de l'État. Dans chaque région, une agence régionale de santé définit et met en œuvre les programmes et actions qui concourent aux objectifs de la politique nationale de santé.",
+          "articles": [
+            {
+              "code": "code-sante-publique",
+              "number": "L. 1411-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038886152",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "code-sante-publique",
+              "number": "L. 1431-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036515441",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ],
+          "missionCodes": [
+            "SA"
+          ]
+        }
+      ],
+      "stateService": {
+        "kind": "ars",
+        "missionCodes": [
+          "SA"
+        ]
+      },
+      "origin": "redaction",
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "key": "action-sociale",
+      "label": "Action sociale",
+      "functions": [
+        "42",
+        "43",
+        "44"
+      ],
+      "banaticCodes": [
+        "3010",
+        "3015",
+        "3020",
+        "3025",
+        "3030",
+        "3035",
+        "3040",
+        "3045",
+        "3050",
+        "3055",
+        "3060"
+      ],
+      "levels": [
+        {
+          "level": "commune",
+          "kind": "transferable",
+          "text": "Un centre communal d'action sociale est créé dans toute commune de 1 500 habitants et plus. Une commune qui n'a pas de centre communal d'action sociale exerce directement ses attributions ou les transfère à un centre intercommunal d'action sociale.",
+          "articles": [
+            {
+              "code": "code-action-sociale-familles",
+              "number": "L. 123-4",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031106575",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "intercommunalite",
+          "kind": "transferable",
+          "text": "Une intercommunalité à fiscalité propre compétente en matière d'action sociale d'intérêt communautaire peut créer un centre intercommunal d'action sociale. La communauté de communes et la communauté d'agglomération peuvent exercer l'action sociale d'intérêt communautaire.",
+          "articles": [
+            {
+              "code": "code-action-sociale-familles",
+              "number": "L. 123-4-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045213021",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 5214-16",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051459827",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 5216-5",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045210287",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "departement",
+          "kind": "partagee",
+          "text": "Le département définit et met en œuvre la politique d'action sociale. Il est chef de file pour l'action sociale, le développement social et l'autonomie des personnes. Le président du conseil départemental attribue le revenu de solidarité active et accorde l'allocation personnalisée d'autonomie.",
+          "articles": [
+            {
+              "code": "code-action-sociale-familles",
+              "number": "L. 121-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006796483",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 1111-9",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045215195",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "code-action-sociale-familles",
+              "number": "L. 262-13",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027572569",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "code-action-sociale-familles",
+              "number": "L. 232-12",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031727723",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "etat",
+          "kind": "exclusive",
+          "text": "Sont à la charge de l'État, au titre de l'aide sociale, notamment l'aide médicale de l'État, l'allocation simple aux personnes âgées, l'allocation différentielle aux adultes handicapés et les mesures d'aide sociale en matière de logement, d'hébergement et de réinsertion.",
+          "articles": [
+            {
+              "code": "code-action-sociale-familles",
+              "number": "L. 121-7",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033810234",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ],
+          "missionCodes": [
+            "SE",
+            "VA",
+            "SA"
+          ]
+        }
+      ],
+      "origin": "redaction",
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "key": "amenagement-logement",
+      "label": "Aménagement et logement",
+      "functions": [
+        "5"
+      ],
+      "banaticCodes": [
+        "3500",
+        "5500",
+        "5505",
+        "5510",
+        "5515",
+        "5520",
+        "5525",
+        "5530",
+        "5540",
+        "6500",
+        "6505",
+        "6510",
+        "6515",
+        "6520",
+        "6525",
+        "6530",
+        "6535",
+        "7000",
+        "2070",
+        "7530"
+      ],
+      "levels": [
+        {
+          "level": "commune",
+          "kind": "transferable",
+          "text": "La commune qui n'est pas membre d'une intercommunalité compétente élabore le plan local d'urbanisme. Dans les communes dotées d'un plan local d'urbanisme, le maire délivre, au nom de la commune, les permis de construire, d'aménager ou de démolir.",
+          "articles": [
+            {
+              "code": "code-urbanisme",
+              "number": "L. 153-8",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031211332",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "code-urbanisme",
+              "number": "L. 422-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028810368",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "intercommunalite",
+          "kind": "transferable",
+          "text": "L'intercommunalité compétente en matière de plan local d'urbanisme élabore ce plan. Le programme local de l'habitat est établi par une intercommunalité. La communauté de communes exerce de plein droit l'aménagement de l'espace pour la conduite d'actions d'intérêt communautaire.",
+          "articles": [
+            {
+              "code": "code-urbanisme",
+              "number": "L. 153-8",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031211332",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "code-construction-habitation",
+              "number": "L. 302-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546338",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 5214-16",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051459827",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "region",
+          "kind": "partagee",
+          "text": "La région, à l'exception de l'Île-de-France, des régions d'outre-mer et des collectivités à statut particulier, élabore le schéma régional d'aménagement, de développement durable et d'égalité des territoires. Elle est chef de file pour l'aménagement et le développement durable du territoire.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 4251-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048247199",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 1111-9",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045215195",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "etat",
+          "kind": "exclusive",
+          "text": "Le droit à un logement décent et indépendant est garanti par l'État à toute personne qui réside sur le territoire de façon régulière et ne peut y accéder ou s'y maintenir par ses propres moyens.",
+          "articles": [
+            {
+              "code": "code-construction-habitation",
+              "number": "L. 300-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006824680",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ],
+          "missionCodes": [
+            "VA"
+          ]
+        }
+      ],
+      "origin": "redaction",
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "key": "action-economique",
+      "label": "Action économique",
+      "functions": [
+        "6"
+      ],
+      "banaticCodes": [
+        "4000",
+        "4005",
+        "4010",
+        "4500",
+        "4505",
+        "4510",
+        "4515",
+        "4520",
+        "7500",
+        "7505",
+        "7535"
+      ],
+      "levels": [
+        {
+          "level": "commune",
+          "kind": "partagee",
+          "text": "Les communes, la métropole de Lyon et les intercommunalités à fiscalité propre sont seules compétentes pour définir et attribuer les aides à l'investissement immobilier des entreprises et à la location de terrains ou d'immeubles.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 1511-3",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031104374",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "intercommunalite",
+          "kind": "transferable",
+          "text": "La communauté de communes, la communauté d'agglomération et la métropole exercent de plein droit, à la place des communes membres, la création, l'aménagement et la gestion des zones d'activité. La communauté de communes exerce aussi la promotion du tourisme, dont la création d'offices de tourisme.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 5214-16",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051459827",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 5216-5",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045210287",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 5217-2",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045210228",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 1511-3",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031104374",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "region",
+          "kind": "exclusive",
+          "text": "Le conseil régional est seul compétent pour définir les régimes d'aides et décider de l'octroi des aides aux entreprises dans la région, sous réserve des aides que la loi confie à d'autres collectivités.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 1511-2",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045213549",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        }
+      ],
+      "origin": "redaction",
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "key": "environnement",
+      "label": "Environnement, eau et déchets",
+      "functions": [
+        "7"
+      ],
+      "banaticCodes": [
+        "1005",
+        "1010",
+        "1015",
+        "1020",
+        "1025",
+        "1030",
+        "1035",
+        "1040",
+        "1045",
+        "1505",
+        "1510",
+        "1515",
+        "1520",
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020",
+        "2025",
+        "2030",
+        "2035",
+        "2040",
+        "2045",
+        "2050",
+        "2055",
+        "2060",
+        "7581",
+        "2065",
+        "2075",
+        "2080",
+        "2085",
+        "2090",
+        "2095",
+        "7578",
+        "5535",
+        "7580"
+      ],
+      "levels": [
+        {
+          "level": "commune",
+          "kind": "transferable",
+          "text": "Les communes sont compétentes en matière de distribution d'eau potable et d'assainissement des eaux usées. Les communes ou les intercommunalités assurent la collecte et le traitement des déchets des ménages.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 2224-7-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046783831",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 2224-8",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046783826",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 2224-13",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041598995",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "intercommunalite",
+          "kind": "transferable",
+          "text": "La communauté d'agglomération exerce de plein droit l'eau, l'assainissement des eaux usées, la collecte et le traitement des déchets des ménages et la gestion des milieux aquatiques et la prévention des inondations. La métropole exerce ces compétences de plein droit. La communauté de communes exerce de plein droit la collecte et le traitement des déchets et la gestion des milieux aquatiques et la prévention des inondations ; elle exerce de plein droit l'eau et l'assainissement des eaux usées lorsque toutes ses communes les lui avaient transférés à la date de la loi n° 2025-327 du 11 avril 2025, et peut sinon les exercer.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 5216-5",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045210287",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 5217-2",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045210228",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 5214-16",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051459827",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "departement",
+          "kind": "exclusive",
+          "text": "Le département est compétent pour élaborer et mettre en œuvre une politique de protection, de gestion et d'ouverture au public des espaces naturels sensibles.",
+          "articles": [
+            {
+              "code": "code-urbanisme",
+              "number": "L. 113-8",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031210321",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "region",
+          "kind": "partagee",
+          "text": "La région est chef de file pour la protection de la biodiversité et pour le climat, la qualité de l'air et l'énergie. Chaque région est couverte par un plan régional de prévention et de gestion des déchets, et le schéma régional d'aménagement fixe des objectifs de prévention et de gestion des déchets.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 1111-9",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045215195",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "code-environnement",
+              "number": "L. 541-13",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043974969",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 4251-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048247199",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        }
+      ],
+      "origin": "redaction",
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "key": "voirie",
+      "label": "Routes et voirie",
+      "functions": [
+        "84"
+      ],
+      "banaticCodes": [
+        "6040",
+        "6045",
+        "6075"
+      ],
+      "levels": [
+        {
+          "level": "commune",
+          "kind": "transferable",
+          "text": "Les voies communales font partie du domaine public routier communal. Leurs dépenses d'entretien sont des dépenses obligatoires des communes.",
+          "articles": [
+            {
+              "code": "code-voirie-routiere",
+              "number": "L. 141-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006398525",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "code-voirie-routiere",
+              "number": "L. 141-8",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050031660",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "intercommunalite",
+          "kind": "transferable",
+          "text": "La métropole exerce de plein droit, à la place des communes, la création, l'aménagement et l'entretien de voirie. La communauté de communes peut exercer la création, l'aménagement et l'entretien de la voirie ; la communauté d'agglomération peut exercer la création ou l'aménagement et l'entretien de voirie d'intérêt communautaire.",
+          "articles": [
+            {
+              "code": "cgct",
+              "number": "L. 5217-2",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045210228",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 5214-16",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051459827",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "cgct",
+              "number": "L. 5216-5",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045210287",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "departement",
+          "kind": "exclusive",
+          "text": "Les routes départementales font partie du domaine public routier départemental. Les dépenses de construction, d'aménagement et d'entretien des routes départementales sont à la charge du département.",
+          "articles": [
+            {
+              "code": "code-voirie-routiere",
+              "number": "L. 131-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006398515",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "code-voirie-routiere",
+              "number": "L. 131-2",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006398516",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "etat",
+          "kind": "exclusive",
+          "text": "Les autoroutes et les routes nationales forment le domaine public routier national.",
+          "articles": [
+            {
+              "code": "code-voirie-routiere",
+              "number": "L. 121-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006398487",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ],
+          "missionCodes": [
+            "TA"
+          ]
+        }
+      ],
+      "origin": "redaction",
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "key": "transports",
+      "label": "Transports",
+      "functions": [
+        "80",
+        "81",
+        "82",
+        "83",
+        "85",
+        "86",
+        "87",
+        "89"
+      ],
+      "banaticCodes": [
+        "6000",
+        "6005",
+        "6010",
+        "6015",
+        "6020",
+        "6025",
+        "6030",
+        "6035",
+        "6055",
+        "6060",
+        "6065",
+        "7579",
+        "6070"
+      ],
+      "levels": [
+        {
+          "level": "intercommunalite",
+          "kind": "transferable",
+          "text": "Les communautés d'agglomération, les communautés urbaines, les métropoles et les communautés de communes auxquelles leurs communes ont transféré la compétence sont autorités organisatrices de la mobilité dans leur ressort territorial.",
+          "articles": [
+            {
+              "code": "code-transports",
+              "number": "L. 1231-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045210447",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "region",
+          "kind": "exclusive",
+          "text": "La région est l'autorité organisatrice de la mobilité régionale et l'autorité organisatrice des services de transport ferroviaire de voyageurs d'intérêt régional. Elle a la responsabilité de l'organisation et du fonctionnement des transports scolaires, sauf dans les ressorts territoriaux où cette responsabilité revient à l'autorité organisatrice de la mobilité.",
+          "articles": [
+            {
+              "code": "code-transports",
+              "number": "L. 1231-3",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043976872",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "code-transports",
+              "number": "L. 2121-3",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043976861",
+              "readOn": "2026-12-02"
+            },
+            {
+              "code": "code-transports",
+              "number": "L. 3111-7",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043343069",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [
+            "src-dgcl-repartition-competences-2025-07"
+          ]
+        },
+        {
+          "level": "etat",
+          "kind": "exclusive",
+          "text": "L'État est l'autorité organisatrice des services de transport ferroviaire de voyageurs d'intérêt national.",
+          "articles": [
+            {
+              "code": "code-transports",
+              "number": "L. 2121-1",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037116091",
+              "readOn": "2026-12-02"
+            }
+          ],
+          "sourceIds": [],
+          "missionCodes": [
+            "TA"
+          ]
+        }
+      ],
+      "origin": "redaction",
+      "reviewedOn": "2026-12-03"
+    }
+  ]
+}
