@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T06:30:00Z",
+  "updatedAt": "2026-12-03T06:19:00Z",
   "actors": [
     {
       "id": "act-amiel-david",
@@ -46,6 +46,28 @@
           "from": "2026-02-26",
           "sourceIds": [
             "src-dila-protocole-2026-04-16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-haddad-benjamin",
+      "firstName": "Benjamin",
+      "lastName": "Haddad",
+      "sortName": "Haddad, Benjamin",
+      "refs": {
+        "anActeur": "PA795958"
+      },
+      "roles": [
+        {
+          "kind": "membre-gouvernement",
+          "label": "Ministre délégué auprès du ministre de l’Europe et des affaires étrangères, chargé de l'Europe",
+          "organ": {
+            "anOrgane": "PO873710"
+          },
+          "from": "2025-10-13",
+          "sourceIds": [
+            "src-an-amo30-2026-12-02"
           ]
         }
       ]
@@ -163,6 +185,22 @@
       "themeKey": "edu",
       "announcementIds": [
         "ann-2026-11-25-lecornu-decret-ecole-polytechnique"
+      ]
+    },
+    {
+      "id": "mes-pjl-accord-cadre-france-andorre-cooperation-sanitaire",
+      "title": "Dépôt d'un projet de loi autorisant l'approbation de l'accord-cadre entre la France et Andorre sur la coopération sanitaire transfrontalière",
+      "themeKey": "san",
+      "announcementIds": [
+        "ann-2026-12-02-haddad-accord-andorre"
+      ]
+    },
+    {
+      "id": "mes-pjl-conventions-france-seychelles-entraide-penale-extradition",
+      "title": "Dépôt d'un projet de loi autorisant l'approbation de la convention d'entraide judiciaire en matière pénale et de la convention d'extradition entre la France et les Seychelles",
+      "themeKey": "sec",
+      "announcementIds": [
+        "ann-2026-12-02-haddad-conventions-seychelles"
       ]
     }
   ],
@@ -343,6 +381,49 @@
         "src-cm-2026-11-25"
       ],
       "origin": "redaction"
+    },
+    {
+      "id": "ann-2026-12-02-haddad-accord-andorre",
+      "actorId": "act-haddad-benjamin",
+      "roleLabel": "Ministre délégué auprès du ministre de l’Europe et des affaires étrangères, chargé de l’Europe",
+      "date": "2026-12-02",
+      "place": "Paris, Conseil des ministres",
+      "channel": "conseil-des-ministres",
+      "quote": "Le ministre délégué auprès du ministre de l’Europe et des affaires étrangères, chargé de l’Europe, a présenté un projet de loi autorisant l’approbation de l’accord-cadre entre le Gouvernement de la République française et le Gouvernement de la Principauté d’Andorre sur la coopération sanitaire transfrontalière.",
+      "nature": "legislative",
+      "themeKey": "san",
+      "measureId": "mes-pjl-accord-cadre-france-andorre-cooperation-sanitaire",
+      "texts": [
+        {
+          "anDossier": "DLR5L17N55339",
+          "senatDossier": "pjl26-225"
+        }
+      ],
+      "sourceIds": [
+        "src-cm-2026-12-02"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "ann-2026-12-02-haddad-conventions-seychelles",
+      "actorId": "act-haddad-benjamin",
+      "roleLabel": "Ministre délégué auprès du ministre de l’Europe et des affaires étrangères, chargé de l’Europe",
+      "date": "2026-12-02",
+      "place": "Paris, Conseil des ministres",
+      "channel": "conseil-des-ministres",
+      "quote": "Le ministre délégué auprès du ministre de l’Europe et des affaires étrangères, chargé de l’Europe, a présenté un projet de loi autorisant l’approbation de la convention d’entraide judiciaire en matière pénale entre le Gouvernement de la République française et le Gouvernement de la République des Seychelles et de la convention d’extradition entre le Gouvernement de la République française et le Gouvernement de la République des Seychelles.",
+      "nature": "legislative",
+      "themeKey": "sec",
+      "measureId": "mes-pjl-conventions-france-seychelles-entraide-penale-extradition",
+      "texts": [
+        {
+          "anDossier": "DLR5L17N55336"
+        }
+      ],
+      "sourceIds": [
+        "src-cm-2026-12-02"
+      ],
+      "origin": "redaction"
     }
   ],
   "followUps": [
@@ -501,6 +582,37 @@
       },
       "sourceIds": [
         "src-senat-dossier-pjl26-192"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "sui-2026-12-02-depot-pjl-accord-france-andorre",
+      "measureId": "mes-pjl-accord-cadre-france-andorre-cooperation-sanitaire",
+      "date": "2026-12-02",
+      "kind": "projet-loi-depose",
+      "description": "Dépôt du projet de loi au Sénat (texte n° 225, 2026-2027).",
+      "refs": {
+        "anDossier": "DLR5L17N55339",
+        "senatDossier": "pjl26-225",
+        "anDocument": "PRJLSNR5S499B0225"
+      },
+      "sourceIds": [
+        "src-senat-dossier-pjl26-225"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "sui-2026-12-02-depot-pjl-conventions-france-seychelles",
+      "measureId": "mes-pjl-conventions-france-seychelles-entraide-penale-extradition",
+      "date": "2026-12-02",
+      "kind": "projet-loi-depose",
+      "description": "Dépôt du projet de loi à l'Assemblée nationale (n° 3552).",
+      "refs": {
+        "anDossier": "DLR5L17N55336",
+        "anDocument": "PRJLANR5L17B3552"
+      },
+      "sourceIds": [
+        "src-an-dossier-dlr5l17n55336"
       ],
       "origin": "redaction"
     }

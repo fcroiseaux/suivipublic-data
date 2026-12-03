@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T00:00:00Z",
+  "updatedAt": "2026-12-03T06:19:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4363,6 +4363,71 @@
       "retrievedAt": "2026-12-02T20:41:00Z",
       "licence": "Licence Ouverte 2.0",
       "format": "pdf"
+    },
+    "src-cm-2026-12-02": {
+      "title": "Compte rendu du Conseil des ministres du 2 décembre 2026",
+      "publisher": "Présidence de la République",
+      "kind": "presidence",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/02/compte-rendu-du-conseil-des-ministres-du-2-decembre-2026",
+      "publishedOn": "2026-12-02",
+      "retrievedAt": "2026-12-03T06:11:41Z",
+      "licence": "Conditions de réutilisation du site elysee.fr non vérifiées",
+      "format": "html"
+    },
+    "src-senat-dossier-pjl26-225": {
+      "title": "Dossier législatif : Accord France - Andorre",
+      "publisher": "Sénat",
+      "kind": "senat",
+      "url": "https://www.senat.fr/dossier-legislatif/pjl26-225.html",
+      "retrievedAt": "2026-12-03T06:13:12Z",
+      "licence": "Licence du Sénat",
+      "format": "html"
+    },
+    "src-an-dossier-dlr5l17n55336": {
+      "title": "Dossier législatif : Projet de loi autorisant l’approbation de la convention d’entraide judiciaire en matière pénale entre le Gouvernement de la République française et le Gouvernement de la République des Seychelles",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55336",
+      "retrievedAt": "2026-12-03T06:13:13Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-an-amo30-2026-12-02": {
+      "title": "Députés, mandats et organes de la 17e législature (export AMO30)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip",
+      "publishedOn": "2026-12-02",
+      "retrievedAt": "2026-12-03T06:12:18Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "json"
+    },
+    "src-an-cr-2026-12-01-seance-2": {
+      "title": "Compte rendu de la deuxième séance du mardi 1er décembre 2026",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-mardi-01-decembre-2026",
+      "retrievedAt": "2026-12-03T06:14:44Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-an-cr-2026-12-02-seance-1": {
+      "title": "Compte rendu de la première séance du mercredi 2 décembre 2026",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mercredi-02-decembre-2026",
+      "retrievedAt": "2026-12-03T06:14:46Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-senat-cri-2026-12-01": {
+      "title": "Compte rendu intégral de la séance du 1er décembre 2026",
+      "publisher": "Sénat",
+      "kind": "senat",
+      "url": "https://www.senat.fr/seances/s202612/s20261201/s20261201_mono.html",
+      "retrievedAt": "2026-12-03T06:14:49Z",
+      "licence": "Licence du Sénat",
+      "format": "html"
     }
   }
 }
