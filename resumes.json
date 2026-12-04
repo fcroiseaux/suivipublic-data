@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-04T06:14:00Z",
+  "summaries": [
+    {
+      "id": "res-dlr5l17n50645-2026-12-01",
+      "text": {
+        "anDossier": "DLR5L17N50645"
+      },
+      "textVersion": {
+        "label": "Texte adopté par l'Assemblée nationale en première lecture",
+        "refs": {
+          "anDocument": "PIONANR5L17BTA0383"
+        },
+        "date": "2026-12-01"
+      },
+      "object": "Le texte modifie le code rural et de la pêche maritime pour interdire la cession d'animaux de compagnie dans les foires, salons et autres manifestations, et fixe les exceptions, les obligations des organisateurs et la sanction applicable.",
+      "provisions": [
+        "Supprime, à la fin du premier alinéa de l'article L. 214-7 du code rural et de la pêche maritime, les mots « non spécifiquement consacrés aux animaux » (article 1er).",
+        "Étend l'interdiction prévue à ce premier alinéa à la prise de commande, à la réservation et au versement d'un acompte, y compris lorsque la remise de l'animal doit intervenir après la manifestation (article 1er).",
+        "Interdit la présentation au public de chiens et de chats âgés de moins de quatre mois lors de ces manifestations (article 1er).",
+        "Permet au représentant de l'État dans le département d'autoriser, pendant une ou plusieurs périodes prédéfinies, des opérations de vente d'animaux de compagnie autres que les chiens et les chats, par des professionnels exerçant des activités de vente ou par des particuliers membres d'une association agréée, lors de manifestations spécifiquement consacrées à ces animaux, sous réserve d'un protocole de contrôle sanitaire élaboré par l'organisateur et d'installations conformes aux règles sanitaires et de protection animale en vigueur (article 1er).",
+        "Exclut de ces interdictions les cessions d'animaux réalisées par une fondation ou par une association de protection des animaux régulièrement déclarée, dans le respect de l'article L. 214-8 (article 1er).",
+        "Insère au dernier alinéa de l'article L. 214-7, après le mot « département », les mots « , en y joignant la liste des exposants présentant des animaux, » et prévoit que l'organisateur s'assure du respect, lors de la manifestation, des interdictions prévues à cet article (article 1er).",
+        "Permet à l'autorité administrative, lorsque l'organisateur manque à cette obligation et après l'avoir mis en mesure de présenter ses observations, de prononcer une amende administrative d'au plus 15 000 euros pour une personne physique et 75 000 euros pour une personne morale, d'un montant proportionné à la gravité du manquement, et de s'opposer à la tenue d'une manifestation déclarée par un organisateur ayant fait l'objet d'une telle amende au cours des trois années précédentes (article 1er).",
+        "Ajoute l'article L. 214-7 à la liste figurant au I de l'article L. 206-2 du code rural et de la pêche maritime (article 1er).",
+        "Remplace, à la fin du dernier alinéa du VI de l'article L. 214-8 du même code, les mots « aux articles L. 214-6-2 et L. 214-6-3 » par les mots « à l'article L. 214-6-2 » (article 2)."
+      ],
+      "entryIntoForce": "La loi entre en vigueur un an après sa promulgation (article 3).",
+      "themeKeys": [
+        "agr"
+      ],
+      "sourceIds": [
+        "src-an-ta-pionanr5l17bta0383"
+      ],
+      "origin": "redaction"
+    }
+  ]
+}

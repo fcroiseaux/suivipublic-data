@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T06:19:00Z",
+  "updatedAt": "2026-12-04T06:14:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4426,6 +4426,44 @@
       "kind": "senat",
       "url": "https://www.senat.fr/seances/s202612/s20261201/s20261201_mono.html",
       "retrievedAt": "2026-12-03T06:14:49Z",
+      "licence": "Licence du Sénat",
+      "format": "html"
+    },
+    "src-an-ta-pionanr5l17bta0383": {
+      "title": "Proposition de loi interdisant la cession d'animaux de compagnie dans les foires, salons et autres manifestations, adoptée par l'Assemblée nationale en première lecture (texte adopté n° 383)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17BTA0383.html",
+      "publishedOn": "2026-12-01",
+      "retrievedAt": "2026-12-04T06:10:40Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-jorf-jorftext000055181774": {
+      "title": "LOI n° 2026-1112 du 3 décembre 2026 de finances de fin de gestion pour 2026 (1)",
+      "publisher": "Journal officiel de la République française (DILA)",
+      "kind": "journal-officiel",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181774",
+      "publishedOn": "2026-12-04",
+      "retrievedAt": "2026-12-04T06:05:19Z",
+      "licence": "Licence Ouverte 2.0",
+      "format": "xml"
+    },
+    "src-an-cr-2026-12-03-seance-1": {
+      "title": "Compte rendu de la première séance du jeudi 3 décembre 2026",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-jeudi-03-decembre-2026",
+      "retrievedAt": "2026-12-04T06:09:00Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-senat-cri-2026-12-03": {
+      "title": "Compte rendu intégral de la séance du 3 décembre 2026",
+      "publisher": "Sénat",
+      "kind": "senat",
+      "url": "https://www.senat.fr/seances/s202612/s20261203/s20261203_mono.html",
+      "retrievedAt": "2026-12-04T06:09:00Z",
       "licence": "Licence du Sénat",
       "format": "html"
     }
