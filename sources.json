@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T06:14:00Z",
+  "updatedAt": "2026-12-05T07:00:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4465,6 +4465,25 @@
       "url": "https://www.senat.fr/seances/s202612/s20261203/s20261203_mono.html",
       "retrievedAt": "2026-12-04T06:09:00Z",
       "licence": "Licence du Sénat",
+      "format": "html"
+    },
+    "src-elysee-2026-12-03-cinq-ans-france-2030": {
+      "title": "Cinq ans de France 2030.",
+      "publisher": "Présidence de la République",
+      "kind": "presidence",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/03/cinq-ans-de-france-2030",
+      "publishedOn": "2026-12-03",
+      "retrievedAt": "2026-12-05T06:12:00Z",
+      "licence": "Conditions de réutilisation du site elysee.fr non vérifiées",
+      "format": "html"
+    },
+    "src-an-presidence-discours-51506": {
+      "title": "Discours de la présidente de l'Assemblée nationale à l'ouverture du colloque sur le traité sur la haute mer",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://presidence.assemblee-nationale.fr/activites/discours/51506",
+      "retrievedAt": "2026-12-05T06:30:00Z",
+      "licence": "Licence Ouverte 1.0",
       "format": "html"
     }
   }
