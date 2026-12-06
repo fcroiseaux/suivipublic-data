@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:00:00Z",
+  "updatedAt": "2026-12-06T06:15:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4484,6 +4484,15 @@
       "url": "https://presidence.assemblee-nationale.fr/activites/discours/51506",
       "retrievedAt": "2026-12-05T06:30:00Z",
       "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-senat-cri-2026-12-04": {
+      "title": "Compte rendu intégral de la séance du 4 décembre 2026",
+      "publisher": "Sénat",
+      "kind": "senat",
+      "url": "https://www.senat.fr/seances/s202612/s20261204/s20261204_mono.html",
+      "retrievedAt": "2026-12-06T06:07:00Z",
+      "licence": "Licence du Sénat",
       "format": "html"
     }
   }
