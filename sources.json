@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T06:11:00Z",
+  "updatedAt": "2026-12-09T06:17:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4540,6 +4540,15 @@
       "url": "https://www.senat.fr/seances/s202612/s20261207/s20261207_mono.html",
       "retrievedAt": "2026-12-08T06:07:00Z",
       "licence": "Licence du Sénat",
+      "format": "html"
+    },
+    "src-an-cr-2026-12-08-premiere-seance": {
+      "title": "Compte rendu de la première séance du mardi 8 décembre 2026 à l'Assemblée nationale (version provisoire)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mardi-08-decembre-2026",
+      "retrievedAt": "2026-12-09T06:07:00Z",
+      "licence": "Licence Ouverte 1.0",
       "format": "html"
     }
   }

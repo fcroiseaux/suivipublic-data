@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T06:19:00Z",
+  "updatedAt": "2026-12-09T06:17:00Z",
   "actors": [
     {
       "id": "act-amiel-david",
@@ -119,6 +119,22 @@
           ]
         }
       ]
+    },
+    {
+      "id": "act-tabarot-philippe",
+      "firstName": "Philippe",
+      "lastName": "Tabarot",
+      "sortName": "Tabarot, Philippe",
+      "roles": [
+        {
+          "kind": "membre-gouvernement",
+          "label": "Ministre des transports",
+          "from": "2026-02-26",
+          "sourceIds": [
+            "src-dila-protocole-2026-04-16"
+          ]
+        }
+      ]
     }
   ],
   "measures": [
@@ -201,6 +217,22 @@
       "themeKey": "sec",
       "announcementIds": [
         "ann-2026-12-02-haddad-conventions-seychelles"
+      ]
+    },
+    {
+      "id": "mes-decret-trimestres-tuc-retraite-anticipee-carriere-longue",
+      "title": "Publication d'un décret relatif à la prise en compte des trimestres de TUC et de dispositifs assimilés pour la retraite anticipée pour carrière longue",
+      "themeKey": "ret",
+      "announcementIds": [
+        "ann-2026-12-08-farandou-decret-trimestres-tuc-carriere-longue"
+      ]
+    },
+    {
+      "id": "mes-arrete-osp-liaison-aerienne-clermont-ferrand-orly",
+      "title": "Publication d'un arrêté définissant des obligations de service public sur la liaison aérienne entre Clermont-Ferrand et Paris-Orly",
+      "themeKey": "log",
+      "announcementIds": [
+        "ann-2026-12-08-tabarot-arrete-osp-clermont-ferrand-orly"
       ]
     }
   ],
@@ -422,6 +454,39 @@
       ],
       "sourceIds": [
         "src-cm-2026-12-02"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "ann-2026-12-08-farandou-decret-trimestres-tuc-carriere-longue",
+      "actorId": "act-farandou-jean-pierre",
+      "roleLabel": "Ministre du travail et des solidarités",
+      "date": "2026-12-08",
+      "place": "Paris, Assemblée nationale, questions orales sans débat",
+      "channel": "compte-rendu-seance",
+      "quote": "Ce texte prévoit que les trimestres de TUC et de dispositifs assimilés pourront être réputés cotisés pour l’accès à la retraite anticipée pour carrière longue, dans les mêmes conditions que les périodes de chômage indemnisées, et cela, jusqu’à six trimestres. […] J’ai donc le plaisir de vous annoncer que le décret sera prochainement signé par le gouvernement ; il sera mis en œuvre en même temps que les mesures budgétaires.",
+      "nature": "reglementaire",
+      "themeKey": "ret",
+      "measureId": "mes-decret-trimestres-tuc-retraite-anticipee-carriere-longue",
+      "sourceIds": [
+        "src-an-cr-2026-12-08-premiere-seance"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "ann-2026-12-08-tabarot-arrete-osp-clermont-ferrand-orly",
+      "actorId": "act-tabarot-philippe",
+      "roleLabel": "Ministre des transports",
+      "date": "2026-12-08",
+      "place": "Paris, Assemblée nationale, questions orales sans débat",
+      "channel": "compte-rendu-seance",
+      "quote": "Compte tenu de ces conditions, j’entends la demande des collectivités de disposer de huit fréquences hebdomadaires entre Clermont-Ferrand et Orly et d’engager une procédure de mise en concurrence pour l’exploitation exclusive de cette ligne à compter de l’automne 2027. C’est pourquoi j’ai donné mon accord pour que ces OSP soient prochainement définies par arrêté.",
+      "nature": "reglementaire",
+      "themeKey": "log",
+      "measureId": "mes-arrete-osp-liaison-aerienne-clermont-ferrand-orly",
+      "announcedSchedule": "Exploitation exclusive de la ligne à compter de l’automne 2027",
+      "sourceIds": [
+        "src-an-cr-2026-12-08-premiere-seance"
       ],
       "origin": "redaction"
     }
