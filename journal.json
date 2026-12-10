@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T06:40:00Z",
+  "updatedAt": "2026-12-10T10:38:53Z",
   "entries": [
     {
       "id": "jrn-2026-11-20-01",
@@ -1078,6 +1078,16 @@
       "sourceIds": [
         "src-cm-2026-12-09",
         "src-jorf-decret-2026-1137"
+      ]
+    },
+    {
+      "id": "jrn-2026-12-10-02",
+      "date": "2026-12-10",
+      "kind": "ajout-source",
+      "target": "budget/etat-2026.json",
+      "note": "Situation mensuelle de l'État à fin octobre 2026 : tableau « Dépenses du budget général par mission et programme » (pages 9 à 11), cumul des AE et des CP consommés pour les 32 missions de 2026. Le site du ministère refusant les téléchargements automatiques, le PDF a été téléchargé par l'éditeur de SuiviPublic depuis son navigateur (empreinte SHA-256 b485c17f5a8f2d8f75e741a28a1928fe5b881b0f8c87e3e1972413874e05797f). Double lecture concordante, totaux recoupés : CP 505 755 M€ pour 505 751 M€ publiés, AE 511 669 M€ pour 511 670 M€ publiés, écarts d'arrondi. Les lignes Audiovisuel public et Plan de relance, sans mission en 2026 et à 0 pour 2026, ne sont pas reprises. La situation à fin septembre 2026 reste dans le fichier.",
+      "sourceIds": [
+        "src-sme-2026-10"
       ]
     }
   ]

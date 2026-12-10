@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T06:40:00Z",
+  "updatedAt": "2026-12-10T10:38:53Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4570,6 +4570,15 @@
       "retrievedAt": "2026-12-10T06:06:00Z",
       "licence": "Licence Ouverte",
       "format": "xml"
+    },
+    "src-sme-2026-10": {
+      "title": "Situation mensuelle de l'État, octobre 2026",
+      "publisher": "Ministère chargé des comptes publics, DGFiP",
+      "kind": "budget",
+      "url": "https://www.economie.gouv.fr/files/files/directions_services/dgfip/media-document/SME_2026-10.pdf",
+      "retrievedAt": "2026-12-10T10:38:53Z",
+      "licence": "Licence Ouverte 2.0",
+      "format": "pdf"
     }
   }
 }
