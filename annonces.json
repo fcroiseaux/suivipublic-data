@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T06:40:00Z",
+  "updatedAt": "2026-12-11T06:40:00Z",
   "actors": [
     {
       "id": "act-amiel-david",
@@ -43,6 +43,22 @@
         {
           "kind": "membre-gouvernement",
           "label": "Ministre du travail et des solidarités",
+          "from": "2026-02-26",
+          "sourceIds": [
+            "src-dila-protocole-2026-04-16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-gatel-francoise",
+      "firstName": "Françoise",
+      "lastName": "Gatel",
+      "sortName": "Gatel, Françoise",
+      "roles": [
+        {
+          "kind": "membre-gouvernement",
+          "label": "Ministre de l'aménagement du territoire et de la décentralisation",
           "from": "2026-02-26",
           "sourceIds": [
             "src-dila-protocole-2026-04-16"
@@ -257,6 +273,14 @@
       "themeKey": "inst",
       "announcementIds": [
         "ann-2026-12-09-nunez-decret-election-president-republique-procurations"
+      ]
+    },
+    {
+      "id": "mes-decret-simplification-normes-bati-public",
+      "title": "Publication d'un décret de simplification des normes relatives au bâti public",
+      "themeKey": "log",
+      "announcementIds": [
+        "ann-2026-12-09-gatel-decret-simplification-normes-bati-public"
       ]
     }
   ],
@@ -527,6 +551,22 @@
       "measureId": "mes-decret-election-president-republique-vote-procuration",
       "sourceIds": [
         "src-cm-2026-12-09"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "ann-2026-12-09-gatel-decret-simplification-normes-bati-public",
+      "actorId": "act-gatel-francoise",
+      "roleLabel": "Ministre de l'aménagement du territoire et de la décentralisation",
+      "date": "2026-12-09",
+      "place": "Paris, Sénat, questions d'actualité au Gouvernement",
+      "channel": "compte-rendu-seance",
+      "quote": "Un quatrième décret est en cours de rédaction. Il porte sur un sujet qui tient à cœur au Sénat : la simplification des normes relatives au bâti public.",
+      "nature": "reglementaire",
+      "themeKey": "log",
+      "measureId": "mes-decret-simplification-normes-bati-public",
+      "sourceIds": [
+        "src-senat-cri-2026-12-09"
       ],
       "origin": "redaction"
     }

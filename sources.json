@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T10:38:53Z",
+  "updatedAt": "2026-12-11T06:40:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4579,6 +4579,34 @@
       "retrievedAt": "2026-12-10T10:38:53Z",
       "licence": "Licence Ouverte 2.0",
       "format": "pdf"
+    },
+    "src-senat-cri-2026-12-09": {
+      "title": "Compte rendu intégral de la séance du 9 décembre 2026 (version provisoire)",
+      "publisher": "Sénat",
+      "kind": "senat",
+      "url": "https://www.senat.fr/seances/s202612/s20261209/s20261209_mono.html",
+      "retrievedAt": "2026-12-11T06:10:00Z",
+      "licence": "Licence du Sénat",
+      "format": "html"
+    },
+    "src-an-cr-2026-12-10-seance-2": {
+      "title": "Compte rendu de la deuxième séance du jeudi 10 décembre 2026 à l'Assemblée nationale (version provisoire)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-jeudi-10-decembre-2026",
+      "retrievedAt": "2026-12-11T06:09:00Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-elysee-2026-12-10-ecole-de-guerre": {
+      "title": "150 ans de l'École de guerre.",
+      "publisher": "Présidence de la République",
+      "kind": "presidence",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+      "publishedOn": "2026-12-10",
+      "retrievedAt": "2026-12-11T06:08:00Z",
+      "licence": "Conditions de réutilisation du site elysee.fr non vérifiées",
+      "format": "html"
     }
   }
 }
