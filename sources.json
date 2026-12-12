@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T06:40:00Z",
+  "updatedAt": "2026-12-12T06:40:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4607,6 +4607,35 @@
       "retrievedAt": "2026-12-11T06:08:00Z",
       "licence": "Conditions de réutilisation du site elysee.fr non vérifiées",
       "format": "html"
+    },
+    "src-an-cr-2026-12-11-seance-2": {
+      "title": "Compte rendu de la deuxième séance du vendredi 11 décembre 2026 à l'Assemblée nationale (version provisoire)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-vendredi-11-decembre-2026",
+      "retrievedAt": "2026-12-12T06:08:00Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-an-motion-mionanr5l17b3609-n28": {
+      "title": "Motion de censure présentée par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 de leurs collègues (déposée en application de l'article 49, alinéa 3, de la Constitution), 11 décembre 2026",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/opendata/MIONANR5L17B3609-N28.html",
+      "publishedOn": "2026-12-11",
+      "retrievedAt": "2026-12-12T06:14:00Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-an-amo10-2026-12-11": {
+      "title": "Députés actifs, mandats actifs et organes (export AMO10 de l'Assemblée nationale, 11 décembre 2026)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_actifs_mandats_actifs_organes/AMO10_deputes_actifs_mandats_actifs_organes.json.zip",
+      "publishedOn": "2026-12-11",
+      "retrievedAt": "2026-12-12T06:12:00Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "json"
     }
   }
 }

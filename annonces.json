@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T06:40:00Z",
+  "updatedAt": "2026-12-12T06:40:00Z",
   "actors": [
     {
       "id": "act-amiel-david",
@@ -153,6 +153,28 @@
       ]
     },
     {
+      "id": "act-peu-stephane",
+      "firstName": "Stéphane",
+      "lastName": "Peu",
+      "sortName": "Peu, Stéphane",
+      "refs": {
+        "anActeur": "PA721270"
+      },
+      "roles": [
+        {
+          "kind": "president-groupe",
+          "label": "Président du groupe Gauche Démocrate et Républicaine à l'Assemblée nationale",
+          "organ": {
+            "anOrgane": "PO845514"
+          },
+          "from": "2025-04-01",
+          "sourceIds": [
+            "src-an-amo10-2026-12-11"
+          ]
+        }
+      ]
+    },
+    {
       "id": "act-tabarot-philippe",
       "firstName": "Philippe",
       "lastName": "Tabarot",
@@ -281,6 +303,14 @@
       "themeKey": "log",
       "announcementIds": [
         "ann-2026-12-09-gatel-decret-simplification-normes-bati-public"
+      ]
+    },
+    {
+      "id": "mes-motion-censure-plf-2027-nouvelle-lecture",
+      "title": "Dépôt d'une motion de censure au cours de la nouvelle lecture du projet de loi de finances pour 2027",
+      "themeKey": "fin",
+      "announcementIds": [
+        "ann-2026-12-11-peu-motion-censure-plf-2027-nouvelle-lecture"
       ]
     }
   ],
@@ -569,6 +599,27 @@
         "src-senat-cri-2026-12-09"
       ],
       "origin": "redaction"
+    },
+    {
+      "id": "ann-2026-12-11-peu-motion-censure-plf-2027-nouvelle-lecture",
+      "actorId": "act-peu-stephane",
+      "roleLabel": "Président du groupe Gauche Démocrate et Républicaine",
+      "date": "2026-12-11",
+      "place": "Paris, Assemblée nationale, discussion générale du projet de loi de finances pour 2027 en nouvelle lecture",
+      "channel": "compte-rendu-seance",
+      "quote": "Nous déposerons donc, fort logiquement, une motion de censure.",
+      "nature": "procedurale",
+      "themeKey": "fin",
+      "measureId": "mes-motion-censure-plf-2027-nouvelle-lecture",
+      "texts": [
+        {
+          "anDossier": "DLR5L17N54629"
+        }
+      ],
+      "sourceIds": [
+        "src-an-cr-2026-12-11-seance-2"
+      ],
+      "origin": "redaction"
     }
   ],
   "followUps": [
@@ -773,6 +824,20 @@
       },
       "sourceIds": [
         "src-jorf-decret-2026-1137"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "sui-2026-12-11-depot-motion-censure-plf-2027-premiere-partie",
+      "measureId": "mes-motion-censure-plf-2027-nouvelle-lecture",
+      "date": "2026-12-11",
+      "kind": "motion-censure-deposee",
+      "description": "Dépôt à l'Assemblée nationale, en application de l'article 49, alinéa 3, de la Constitution, d'une motion de censure présentée par Mathilde Panot, Cyrielle Chatelain, Stéphane Peu et 113 députés, après l'engagement de la responsabilité du Gouvernement sur la première partie du projet de loi de finances pour 2027 en nouvelle lecture.",
+      "refs": {
+        "anDocument": "MIONANR5L17B3609-N28"
+      },
+      "sourceIds": [
+        "src-an-motion-mionanr5l17b3609-n28"
       ],
       "origin": "redaction"
     }
