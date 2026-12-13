@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T06:40:00Z",
+  "updatedAt": "2026-12-13T06:12:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4636,6 +4636,16 @@
       "retrievedAt": "2026-12-12T06:12:00Z",
       "licence": "Licence Ouverte 1.0",
       "format": "json"
+    },
+    "src-an-ta-pionanr5l17bta0391": {
+      "title": "Proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance : texte adopté n° 391 (texte définitif)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17BTA0391.html",
+      "publishedOn": "2026-12-04",
+      "retrievedAt": "2026-12-13T06:09:00Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
     }
   }
 }

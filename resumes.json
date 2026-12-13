@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T06:14:00Z",
+  "updatedAt": "2026-12-13T06:12:00Z",
   "summaries": [
     {
       "id": "res-dlr5l17n50645-2026-12-01",
@@ -32,6 +32,51 @@
       ],
       "sourceIds": [
         "src-an-ta-pionanr5l17bta0383"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "res-dlr5l17n53067-2026-12-04",
+      "text": {
+        "anDossier": "DLR5L17N53067"
+      },
+      "textVersion": {
+        "label": "Texte adopté sans modification par l'Assemblée nationale en deuxième lecture (texte définitif)",
+        "refs": {
+          "anDocument": "PIONANR5L17BTA0391"
+        },
+        "date": "2026-12-04"
+      },
+      "object": "Le texte modifie le code de l'environnement, le code de la construction et de l'habitation, le code des assurances et le code monétaire et financier pour définir le plan national d'adaptation au changement climatique et une trajectoire de réchauffement de référence, et pour modifier l'indemnisation et la réassurance des catastrophes naturelles.",
+      "provisions": [
+        "Prévoit que le plan national d'adaptation au changement climatique, défini par voie réglementaire, fixe la stratégie opérationnelle et financière de la Nation pour réduire ses vulnérabilités physiques, sanitaires, économiques et sociales à l'évolution du climat, qu'il est adossé à une évaluation des investissements à engager et qu'il est révisé tous les cinq ans, après avis rendus publics du Conseil national de la transition écologique, du Conseil national d'évaluation des normes et du Haut Conseil pour le climat.",
+        "Crée une trajectoire de réchauffement de référence pour l'adaptation au changement climatique, définie par arrêté du ministre chargé de l'environnement après avis public des mêmes conseils, qui projette l'évolution du climat en France au moins jusqu'en 2100 et est réexaminée avant chaque révision du plan.",
+        "Abroge l'article L. 229-4 du code de l'environnement.",
+        "Ajoute la trajectoire de référence aux dispositions de l'article L. 229-26 du code de l'environnement relatives aux plans climat-air-énergie territoriaux, sauf pour les plans transmis pour avis et les schémas de cohérence territoriale valant plan climat-air-énergie territorial en cours d'élaboration ou d'évolution à la promulgation de la loi.",
+        "Prévoit que les plans de prévention des risques naturels prévisibles tiennent compte de la trajectoire de référence lorsque les données disponibles le permettent, selon des modalités fixées par décret en Conseil d'État.",
+        "Supprime, aux articles L. 132-5, L. 132-6 et L. 132-8 du code de la construction et de l'habitation, le mot « préalable », précise à l'article L. 132-5 que l'étude prend en compte l'implantation et les caractéristiques des sols et du bâtiment, et abroge le 2° de l'article L. 132-7.",
+        "Étend l'information des acquéreurs et des locataires prévue au I de l'article L. 125-5 du code de l'environnement aux biens situés dans les zones exposées au phénomène de mouvement de terrain différentiel consécutif à la sécheresse et à la réhydratation des sols.",
+        "Permet que l'indemnité d'assurance dépasse la valeur de la chose assurée, lorsque le contrat le prévoit, ou le montant des travaux de réparation à l'identique, lorsque ce dépassement finance une réparation résiliente après la reconnaissance de l'état de catastrophe naturelle, et interdit à l'assureur de conditionner le versement de l'indemnité à une réparation à l'identique.",
+        "Réserve aux travaux de réparation résiliente la part de l'indemnité qui dépasse le montant d'une réparation à l'identique, ces travaux pouvant inclure l'achat d'un nouveau bien lorsqu'une succession de sinistres rend le terrain impropre à la réparation résiliente.",
+        "Impose la réparation résiliente des biens indemnisés au titre de la garantie contre les effets des catastrophes naturelles, sauf si les travaux excèdent le montant de l'indemnité, prévoit une expertise ordonnée par l'assureur et applique, en cas de refus de l'assuré, une augmentation de la franchise pour les sinistres suivants, y compris en cas de changement d'assureur.",
+        "Inclut dans la garantie contre les effets des catastrophes naturelles, pendant cinq ans à compter de la fin des travaux, les dommages résultant de mesures de réparation sans reprise en sous-œuvre qui n'ont pas mis fin au dommage, lorsque ces mesures réparaient des dommages dus aux mouvements de terrain différentiels consécutifs à la sécheresse et à la réhydratation des sols indemnisés après un arrêté de reconnaissance de l'état de catastrophe naturelle et comprenaient des travaux minimaux de maintien de la teneur hygrométrique des sols figurant sur une liste fixée par arrêté ; met cette couverture à la charge de l'entreprise d'assurance du sinistre initial.",
+        "Fixe les conditions dans lesquelles la responsabilité de la personne qui a réalisé l'expertise ne peut être recherchée et exige, à compter du 1er janvier 2028, une qualification définie par voie réglementaire de la personne morale qui réalise ces expertises.",
+        "Prévoit que l'expertise portant sur un bien endommagé par les mouvements de terrain différentiels consécutifs à la sécheresse et à la réhydratation des sols recommande les travaux minimaux de maintien de la teneur hygrométrique des sols figurant sur la liste fixée par arrêté, sauf s'ils ont été réalisés.",
+        "Prévoit la revalorisation au moins tous les cinq ans, après avis de la caisse centrale de réassurance, du taux prévu au troisième alinéa de l'article L. 125-2 du code des assurances, et permet un taux différent pour les personnes morales et les personnes mentionnées à l'article L. 526-22 du code de commerce.",
+        "Écarte l'obligation d'utiliser l'indemnité pour la réparation lorsque le montant des travaux de remise en état dépasse la valeur de la chose assurée ou lorsque les dommages rendent le terrain impropre à la réparation résiliente.",
+        "Renvoie à un décret en Conseil d'État les obligations des experts désignés par les assureurs et par les assurés, le contenu du rapport d'expertise et les modalités et délais de l'expertise.",
+        "Permet à la caisse centrale de réassurance de refuser sa couverture en réassurance des catastrophes naturelles à une entreprise d'assurance qui commet un acte abusif, défini comme la mise en place d'une organisation ou de relations contractuelles permettant de sélectionner les risques cédés à la caisse ou d'éviter le paiement des sommes qui lui sont dues.",
+        "Permet au fonds mentionné à l'article L. 561-3 du code de l'environnement de contribuer au financement d'actions de prévention du risque d'inondation dont la maîtrise d'ouvrage est assurée par un particulier ou une entreprise dans les communes couvertes par un plan de prévention des risques naturels prévisibles approuvé ou prescrit, ainsi que d'études et de diagnostics expérimentaux de prévention des dommages dus aux mouvements de terrain différentiels et à l'échouage d'algues sargasses.",
+        "Permet la saisine du bureau central de tarification par voie électronique et renvoie à un décret la liste des collèges de ce bureau pour lesquels un second contrat comprenant les mesures de prévention obligatoires est proposé au souscripteur.",
+        "Soumet la création d'un compartiment au sein d'un organisme de titrisation préalablement agréé, pour toute nouvelle transaction ou tout nouveau programme de couverture, à une notification préalable à l'Autorité de contrôle prudentiel et de résolution, qui peut s'y opposer.",
+        "Compense les charges pour l'État par la création d'une taxe additionnelle à l'accise sur les tabacs, et les charges pour les collectivités territoriales par la majoration de la dotation globale de fonctionnement."
+      ],
+      "entryIntoForce": "L'article 4 entre en vigueur un an après la promulgation de la loi.",
+      "themeKeys": [
+        "ecol"
+      ],
+      "sourceIds": [
+        "src-an-ta-pionanr5l17bta0391"
       ],
       "origin": "redaction"
     }
