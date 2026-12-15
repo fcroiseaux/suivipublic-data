@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T06:40:00Z",
+  "updatedAt": "2026-12-15T06:40:00Z",
   "actors": [
     {
       "id": "act-amiel-david",
@@ -838,6 +838,22 @@
       },
       "sourceIds": [
         "src-an-motion-mionanr5l17b3609-n28"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "sui-2026-12-14-vote-motion-censure-plf-2027-premiere-partie",
+      "measureId": "mes-motion-censure-plf-2027-nouvelle-lecture",
+      "date": "2026-12-14",
+      "kind": "motion-censure-votee",
+      "description": "Vote à l'Assemblée nationale (scrutin public n° 10423) sur la motion de censure présentée par Mathilde Panot, Cyrielle Chatelain, Stéphane Peu et 113 députés après l'engagement de la responsabilité du Gouvernement sur la première partie du projet de loi de finances pour 2027 en nouvelle lecture : 125 voix pour l'adoption, la majorité requise étant de 288 ; la motion n'est pas adoptée.",
+      "refs": {
+        "anScrutin": "VTANR5L17V10423",
+        "anDocument": "MIONANR5L17B3609-N28"
+      },
+      "sourceIds": [
+        "src-an-scrutin-10423",
+        "src-an-cr-2026-12-14-seance-1"
       ],
       "origin": "redaction"
     }
