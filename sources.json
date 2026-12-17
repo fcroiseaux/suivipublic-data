@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T06:40:00Z",
+  "updatedAt": "2026-12-17T06:12:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4739,6 +4739,55 @@
       "url": "https://www.senat.fr/seances/s202612/s20261215/s20261215_mono.html",
       "retrievedAt": "2026-12-16T06:13:00Z",
       "licence": "Licence du Sénat",
+      "format": "html"
+    },
+    "src-an-ta-pionanr5l17bta0403": {
+      "title": "Proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie : texte adopté n° 403 (première lecture)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17BTA0403.html",
+      "publishedOn": "2026-12-10",
+      "retrievedAt": "2026-12-17T06:09:00Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-an-cr-2026-12-15-seance-2": {
+      "title": "Compte rendu de la deuxième séance du mardi 15 décembre 2026 à l'Assemblée nationale (version provisoire)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-mardi-15-decembre-2026",
+      "retrievedAt": "2026-12-17T06:07:00Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-elysee-2026-12-15-disparition-de-raoni-metuktire": {
+      "title": "Disparition de Raoni Metuktire.",
+      "publisher": "Présidence de la République",
+      "kind": "presidence",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/15/disparition-de-raoni-metuktire",
+      "publishedOn": "2026-12-15",
+      "retrievedAt": "2026-12-17T06:08:00Z",
+      "licence": "Conditions de réutilisation du site elysee.fr non vérifiées",
+      "format": "html"
+    },
+    "src-elysee-2026-12-16-reunion-de-la-coalition-antibalistique": {
+      "title": "Réunion de la coalition antibalistique.",
+      "publisher": "Présidence de la République",
+      "kind": "presidence",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/16/reunion-de-la-coalition-antibalistique",
+      "publishedOn": "2026-12-16",
+      "retrievedAt": "2026-12-17T06:08:00Z",
+      "licence": "Conditions de réutilisation du site elysee.fr non vérifiées",
+      "format": "html"
+    },
+    "src-elysee-2026-12-16-declaration-franco-belge-dissuasion-avancee": {
+      "title": "Déclaration conjointe sur le renforcement de la coopération franco-belge en matière de dissuasion avancée.",
+      "publisher": "Présidence de la République",
+      "kind": "presidence",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/16/declaration-conjointe-sur-le-renforcement-de-la-cooperation-franco-belge-en-matiere-de-dissuasion-avancee",
+      "publishedOn": "2026-12-16",
+      "retrievedAt": "2026-12-17T06:08:00Z",
+      "licence": "Conditions de réutilisation du site elysee.fr non vérifiées",
       "format": "html"
     }
   }
