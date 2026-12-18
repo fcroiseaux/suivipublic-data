@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T06:40:00Z",
+  "updatedAt": "2026-12-18T06:40:00Z",
   "actors": [
     {
       "id": "act-amiel-david",
@@ -189,6 +189,28 @@
           ]
         }
       ]
+    },
+    {
+      "id": "act-le-henanff-anne",
+      "firstName": "Anne",
+      "lastName": "Le Hénanff",
+      "sortName": "Le Hénanff, Anne",
+      "refs": {
+        "anActeur": "PA794426"
+      },
+      "roles": [
+        {
+          "kind": "membre-gouvernement",
+          "label": "Ministre déléguée auprès du ministre de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargée de l’intelligence artificielle et du numérique",
+          "organ": {
+            "anOrgane": "PO873718"
+          },
+          "from": "2025-10-13",
+          "sourceIds": [
+            "src-an-amo30-2026-12-18"
+          ]
+        }
+      ]
     }
   ],
   "measures": [
@@ -311,6 +333,38 @@
       "themeKey": "fin",
       "announcementIds": [
         "ann-2026-12-11-peu-motion-censure-plf-2027-nouvelle-lecture"
+      ]
+    },
+    {
+      "id": "mes-pjl-acces-mineurs-reseaux-sociaux",
+      "title": "Dépôt d'un projet de loi interdisant l'accès aux réseaux sociaux aux moins de 15 ans",
+      "themeKey": "num",
+      "announcementIds": [
+        "ann-2026-12-17-le-henanff-pjl-acces-mineurs-reseaux-sociaux"
+      ]
+    },
+    {
+      "id": "mes-pjl-conventions-emploi-familles-agents-diplomatiques",
+      "title": "Dépôt d'un projet de loi autorisant l'approbation de sept conventions bilatérales relatives à l'activité professionnelle rémunérée des membres de la famille des agents diplomatiques et consulaires",
+      "themeKey": "etr",
+      "announcementIds": [
+        "ann-2026-12-17-barrot-pjl-conventions-emploi-familles-agents-diplomatiques"
+      ]
+    },
+    {
+      "id": "mes-pjl-accord-france-oianm-siege",
+      "title": "Dépôt d'un projet de loi autorisant l'approbation de l'accord entre la France et l'Organisation internationale pour les aides à la navigation maritime relatif au siège de l'Organisation",
+      "themeKey": "etr",
+      "announcementIds": [
+        "ann-2026-12-17-barrot-pjl-accord-siege-oianm"
+      ]
+    },
+    {
+      "id": "mes-decret-relevement-smic-mayotte-1er-janvier-2027",
+      "title": "Publication d'un décret portant relèvement du salaire minimum de croissance à Mayotte au 1er janvier 2027",
+      "themeKey": "eco",
+      "announcementIds": [
+        "ann-2026-12-17-farandou-decret-smic-mayotte"
       ]
     }
   ],
@@ -620,6 +674,71 @@
         "src-an-cr-2026-12-11-seance-2"
       ],
       "origin": "redaction"
+    },
+    {
+      "id": "ann-2026-12-17-le-henanff-pjl-acces-mineurs-reseaux-sociaux",
+      "actorId": "act-le-henanff-anne",
+      "roleLabel": "Ministre déléguée auprès du ministre de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargée de l’intelligence artificielle et du numérique",
+      "date": "2026-12-17",
+      "place": "Paris, Conseil des ministres",
+      "channel": "conseil-des-ministres",
+      "quote": "La ministre déléguée auprès du ministre de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargée de l’intelligence artificielle et du numérique, a présenté un projet de loi interdisant l'accès aux réseaux sociaux aux moins de 15 ans.",
+      "nature": "legislative",
+      "themeKey": "num",
+      "measureId": "mes-pjl-acces-mineurs-reseaux-sociaux",
+      "sourceIds": [
+        "src-cm-2026-12-17"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "ann-2026-12-17-barrot-pjl-conventions-emploi-familles-agents-diplomatiques",
+      "actorId": "act-barrot-jean-noel",
+      "roleLabel": "Ministre de l’Europe et des affaires étrangères",
+      "date": "2026-12-17",
+      "place": "Paris, Conseil des ministres",
+      "channel": "conseil-des-ministres",
+      "quote": "Le ministre de l’Europe et des affaires étrangères a présenté un projet de loi autorisant l’approbation de sept conventions bilatérales relatives à l’autorisation d’exercer une activité professionnelle rémunérée au profit des membres de la famille des agents diplomatiques et consulaires, avec les pays suivants : l’Angola, la Bosnie-Herzégovine, le Cameroun, l’Ouzbékistan, Oman, le Togo et le Vietnam.",
+      "nature": "legislative",
+      "themeKey": "etr",
+      "measureId": "mes-pjl-conventions-emploi-familles-agents-diplomatiques",
+      "sourceIds": [
+        "src-cm-2026-12-17"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "ann-2026-12-17-barrot-pjl-accord-siege-oianm",
+      "actorId": "act-barrot-jean-noel",
+      "roleLabel": "Ministre de l’Europe et des affaires étrangères",
+      "date": "2026-12-17",
+      "place": "Paris, Conseil des ministres",
+      "channel": "conseil-des-ministres",
+      "quote": "Le ministre de l’Europe et des affaires étrangères a présenté un projet de loi autorisant l’approbation de l’accord entre le Gouvernement de la République française et l’Organisation internationale pour les aides à la navigation maritime (OIANM) relatif au siège de l’Organisation.",
+      "nature": "legislative",
+      "themeKey": "etr",
+      "measureId": "mes-pjl-accord-france-oianm-siege",
+      "sourceIds": [
+        "src-cm-2026-12-17"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "ann-2026-12-17-farandou-decret-smic-mayotte",
+      "actorId": "act-farandou-jean-pierre",
+      "roleLabel": "Ministre du travail et des solidarités",
+      "date": "2026-12-17",
+      "place": "Paris, Conseil des ministres",
+      "channel": "conseil-des-ministres",
+      "quote": "Le ministre du travail et des solidarités a présenté un décret portant relèvement du salaire minimum de croissance (SMIC) à Mayotte. […] Ainsi, le montant du SMIC brut horaire applicable à Mayotte sera fixé au 1er janvier 2027 à 10,03 euros (contre 9,71 euros depuis le 1er décembre 2026) quand le SMIC mensuel brut, pour une personne à temps plein, passera de 1 472,68 euros à 1 521,22 euros, ce qui correspond à une hausse de 3,30 %.",
+      "nature": "reglementaire",
+      "themeKey": "eco",
+      "measureId": "mes-decret-relevement-smic-mayotte-1er-janvier-2027",
+      "announcedSchedule": "Relèvement au 1er janvier 2027",
+      "sourceIds": [
+        "src-cm-2026-12-17"
+      ],
+      "origin": "redaction"
     }
   ],
   "followUps": [
@@ -854,6 +973,21 @@
       "sourceIds": [
         "src-an-scrutin-10423",
         "src-an-cr-2026-12-14-seance-1"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "sui-2026-12-18-publication-decret-smic-mayotte",
+      "measureId": "mes-decret-relevement-smic-mayotte-1er-janvier-2027",
+      "date": "2026-12-18",
+      "kind": "decret-publie",
+      "description": "Publication au Journal officiel du décret n° 2026-1196 du 17 décembre 2026 portant relèvement du salaire minimum de croissance à Mayotte.",
+      "refs": {
+        "jorf": "JORFTEXT000055279332",
+        "nor": "TRSX2634010D"
+      },
+      "sourceIds": [
+        "src-jorf-decret-2026-1196"
       ],
       "origin": "redaction"
     }

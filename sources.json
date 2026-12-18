@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T06:12:00Z",
+  "updatedAt": "2026-12-18T06:40:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4787,6 +4787,73 @@
       "url": "https://www.elysee.fr/emmanuel-macron/2026/12/16/declaration-conjointe-sur-le-renforcement-de-la-cooperation-franco-belge-en-matiere-de-dissuasion-avancee",
       "publishedOn": "2026-12-16",
       "retrievedAt": "2026-12-17T06:08:00Z",
+      "licence": "Conditions de réutilisation du site elysee.fr non vérifiées",
+      "format": "html"
+    },
+    "src-cm-2026-12-17": {
+      "title": "Compte rendu du Conseil des ministres du 17 décembre 2026",
+      "publisher": "Présidence de la République",
+      "kind": "presidence",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/17/compte-rendu-du-conseil-des-ministres-du-17-decembre-2026",
+      "publishedOn": "2026-12-17",
+      "retrievedAt": "2026-12-18T06:10:14Z",
+      "licence": "Conditions de réutilisation du site elysee.fr non vérifiées",
+      "format": "html"
+    },
+    "src-jorf-decret-2026-1196": {
+      "title": "Décret n° 2026-1196 du 17 décembre 2026 portant relèvement du salaire minimum de croissance à Mayotte (JORF n° 0295 du 18 décembre 2026), flux JORF de la DILA, fichier JORF_20261218-030832",
+      "publisher": "Direction de l'information légale et administrative (DILA)",
+      "kind": "journal-officiel",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261218-030832.tar.gz",
+      "publishedOn": "2026-12-18",
+      "retrievedAt": "2026-12-18T06:05:33Z",
+      "licence": "Licence Ouverte",
+      "format": "xml"
+    },
+    "src-an-amo30-2026-12-18": {
+      "title": "Députés, mandats et organes de la 17e législature (export AMO30)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip",
+      "publishedOn": "2026-12-18",
+      "retrievedAt": "2026-12-18T06:10:52Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "json"
+    },
+    "src-an-cr-2026-12-16-seance-1": {
+      "title": "Compte rendu de la première séance du mercredi 16 décembre 2026 à l'Assemblée nationale (version provisoire)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mercredi-16-decembre-2026",
+      "retrievedAt": "2026-12-18T06:06:17Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-an-cr-2026-12-16-seance-2": {
+      "title": "Compte rendu de la deuxième séance du mercredi 16 décembre 2026 à l'Assemblée nationale (version provisoire)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-mercredi-16-decembre-2026",
+      "retrievedAt": "2026-12-18T06:06:19Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-senat-cri-2026-12-16": {
+      "title": "Compte rendu intégral de la séance du 16 décembre 2026 (version provisoire, partielle)",
+      "publisher": "Sénat",
+      "kind": "senat",
+      "url": "https://www.senat.fr/seances/s202612/s20261216/s20261216_mono.html",
+      "retrievedAt": "2026-12-18T06:06:38Z",
+      "licence": "Licence du Sénat",
+      "format": "html"
+    },
+    "src-elysee-2026-12-17-hommage-national-a-ginette-kolinka": {
+      "title": "Hommage national à Ginette Kolinka.",
+      "publisher": "Présidence de la République",
+      "kind": "presidence",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/17/hommage-national-a-ginette-kolinka",
+      "publishedOn": "2026-12-17",
+      "retrievedAt": "2026-12-18T06:06:07Z",
       "licence": "Conditions de réutilisation du site elysee.fr non vérifiées",
       "format": "html"
     }
