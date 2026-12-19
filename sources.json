@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T06:40:00Z",
+  "updatedAt": "2026-12-19T06:20:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4855,6 +4855,34 @@
       "publishedOn": "2026-12-17",
       "retrievedAt": "2026-12-18T06:06:07Z",
       "licence": "Conditions de réutilisation du site elysee.fr non vérifiées",
+      "format": "html"
+    },
+    "src-an-cr-2026-12-18": {
+      "title": "Compte rendu de la séance du vendredi 18 décembre 2026 à l'Assemblée nationale (version provisoire)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/seance-du-vendredi-18-decembre-2026",
+      "retrievedAt": "2026-12-19T06:12:00Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
+    },
+    "src-senat-cri-2026-12-17": {
+      "title": "Compte rendu intégral de la séance du 17 décembre 2026 (version provisoire)",
+      "publisher": "Sénat",
+      "kind": "senat",
+      "url": "https://www.senat.fr/seances/s202612/s20261217/s20261217_mono.html",
+      "retrievedAt": "2026-12-19T06:14:00Z",
+      "licence": "Licence du Sénat",
+      "format": "html"
+    },
+    "src-an-ta-pionanr5l17bta0400": {
+      "title": "Proposition de loi relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l'Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d'administration de l'ONF : texte adopté n° 400 (texte définitif)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17BTA0400.html",
+      "publishedOn": "2026-12-10",
+      "retrievedAt": "2026-12-19T06:16:00Z",
+      "licence": "Licence Ouverte 1.0",
       "format": "html"
     }
   }
