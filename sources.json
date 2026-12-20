@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T06:20:00Z",
+  "updatedAt": "2026-12-20T06:20:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4884,6 +4884,16 @@
       "retrievedAt": "2026-12-19T06:16:00Z",
       "licence": "Licence Ouverte 1.0",
       "format": "html"
+    },
+    "src-hcfp-avis-2026-7": {
+      "title": "Avis n° 2026-7 relatif au nouvel état des prévisions sous-jacentes aux projets de loi de finances et de financement de la sécurité sociale pour l'année 2027",
+      "publisher": "Haut Conseil des finances publiques",
+      "kind": "hcfp",
+      "url": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf",
+      "publishedOn": "2026-12-17",
+      "retrievedAt": "2026-12-20T06:07:00Z",
+      "licence": "Conditions de réutilisation du site hcfp.fr non vérifiées",
+      "format": "pdf"
     }
   }
 }
