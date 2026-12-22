@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T06:12:00Z",
+  "updatedAt": "2026-12-22T06:10:00Z",
   "summaries": [
     {
       "id": "res-dlr5l17n50645-2026-12-01",
@@ -77,6 +77,43 @@
       ],
       "sourceIds": [
         "src-an-ta-pionanr5l17bta0391"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "res-dlr5l17n55184-2026-12-10",
+      "text": {
+        "anDossier": "DLR5L17N55184"
+      },
+      "textVersion": {
+        "label": "Texte adopté par l'Assemblée nationale en première lecture",
+        "refs": {
+          "anDocument": "PIONANR5L17BTA0402"
+        },
+        "date": "2026-12-10"
+      },
+      "object": "Le texte modifie l'article 244 quater U du code général des impôts pour permettre, à la demande de l'emprunteur, le remboursement de l'éco-prêt à taux zéro selon des mensualités calculées d'après les économies prévisionnelles de dépenses d'énergie résultant des travaux financés.",
+      "provisions": [
+        "Permet, à la demande de l'emprunteur, d'accorder les avances remboursables sans intérêt prévues à l'article 244 quater U du code général des impôts qui financent les catégories de travaux mentionnées aux 1° à 2° du 2 du I de cet article selon des modalités de remboursement tenant compte des économies prévisionnelles de dépenses d'énergie résultant des travaux ; le recours à ces modalités est facultatif.",
+        "Fixe le montant des mensualités de remboursement à 90 % au plus du douzième des économies annuelles prévisionnelles de dépenses d'énergie, et la durée de remboursement à cent quatre-vingts mois au plus, ou deux cent quarante mois pour les travaux mentionnés aux 1° bis à 2° du 2 du I ; maintient les plafonds prévus au 4 du I et limite l'avance aux dépenses éligibles restant à la charge de l'emprunteur après déduction des aides publiques et des aides attribuées au titre des certificats d'économies d'énergie.",
+        "Permet, lorsque ces mensualités ne suffisent pas à rembourser l'avance sur la durée maximale de l'offre de crédit, une offre de crédit complémentaire dans les conditions du droit commun pour la part non financée du coût des travaux, sous réserve de l'appréciation de la solvabilité du demandeur par l'organisme prêteur.",
+        "Prévoit que les économies prévisionnelles sont déterminées avant l'octroi de l'avance selon une méthode nationale définie par décret, sur la base d'un audit énergétique réalisé par un professionnel indépendant sans lien avec l'entreprise susceptible de réaliser les travaux, le prêteur ou le demandeur, et que cette méthode tient compte notamment des caractéristiques et de la localisation du logement, des contraintes climatiques particulières aux départements et régions d'outre-mer et du coût des différentes énergies.",
+        "Retient les économies prévisionnelles pour la durée du prêt et prévoit le réexamen de droit, à la demande de l'emprunteur, des mensualités ou de la durée du crédit lorsque, sept ans au moins après la réalisation des travaux, le douzième des économies annuelles effectives est inférieur de plus de 40 % au coût des mensualités ; la durée de remboursement peut alors être portée à 300 mensualités.",
+        "Impose aux établissements de crédit, aux sociétés de financement et aux sociétés de tiers-financement de prendre en compte les économies prévisionnelles dans l'appréciation de la capacité de remboursement de l'emprunteur et de motiver par écrit tout refus d'une avance sollicitée selon ces modalités.",
+        "Étend ces modalités aux avances consenties aux syndicats de copropriétaires, sous réserve des adaptations nécessaires.",
+        "Renvoie à un décret les modalités d'application de ces mensualités de remboursement, dont la méthode nationale d'évaluation conventionnelle des économies d'énergie et les conditions d'accès des syndicats de copropriétaires.",
+        "Prévoit que le 1° du I de l'article 1er ne s'applique qu'aux sommes venant en déduction de l'impôt dû.",
+        "Prévoit la remise au Parlement par le Gouvernement, au plus tard six mois avant le 1er juillet 2030, d'un rapport d'évaluation de ces modalités de remboursement, qui précise notamment le nombre et les caractéristiques financières des offres émises, le coût pour les finances publiques et la pertinence d'une prorogation.",
+        "Prévoit la remise au Parlement par le Gouvernement, dans un délai de six mois à compter de la promulgation de la loi, d'un rapport sur la prise en charge publique du montant total des travaux de rénovation énergétique pour les ménages aux revenus les plus modestes, puis dégressive en fonction du niveau de revenus, qui évalue notamment les moyens de rénover au moins 700 000 logements par an.",
+        "Compense les pertes de recettes pour l'État par la création d'une taxe additionnelle à l'accise sur les tabacs."
+      ],
+      "entryIntoForce": "L'article 1er s'applique aux offres d'avances remboursables sans intérêt émises à compter du premier jour du sixième mois suivant la publication de la loi et jusqu'au 1er juillet 2030.",
+      "themeKeys": [
+        "log",
+        "ecol"
+      ],
+      "sourceIds": [
+        "src-an-ta-pionanr5l17bta0402"
       ],
       "origin": "redaction"
     }

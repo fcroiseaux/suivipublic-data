@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T06:20:00Z",
+  "updatedAt": "2026-12-22T06:10:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4894,6 +4894,16 @@
       "retrievedAt": "2026-12-20T06:07:00Z",
       "licence": "Conditions de réutilisation du site hcfp.fr non vérifiées",
       "format": "pdf"
+    },
+    "src-an-ta-pionanr5l17bta0402": {
+      "title": "Proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie : texte adopté n° 402 (première lecture)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17BTA0402.html",
+      "publishedOn": "2026-12-10",
+      "retrievedAt": "2026-12-22T06:07:00Z",
+      "licence": "Licence Ouverte 1.0",
+      "format": "html"
     }
   }
 }
