@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T06:40:00Z",
+  "updatedAt": "2026-12-24T06:40:00Z",
   "actors": [
     {
       "id": "act-amiel-david",
@@ -988,6 +988,21 @@
       },
       "sourceIds": [
         "src-jorf-decret-2026-1196"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "sui-2026-12-23-publication-arrete-osp-clermont-ferrand-orly",
+      "measureId": "mes-arrete-osp-liaison-aerienne-clermont-ferrand-orly",
+      "date": "2026-12-23",
+      "kind": "arrete-publie",
+      "description": "Publication au Journal officiel de l'arrêté du 17 décembre 2026 imposant des obligations de service public sur les services aériens entre Clermont-Ferrand et Paris (Orly), à compter du 1er septembre 2027.",
+      "refs": {
+        "jorf": "JORFTEXT000055319616",
+        "nor": "TRAA2633435A"
+      },
+      "sourceIds": [
+        "src-jorf-arrete-2026-12-17-osp-clermont-ferrand-orly"
       ],
       "origin": "redaction"
     }

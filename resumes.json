@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T06:10:00Z",
+  "updatedAt": "2026-12-24T06:40:00Z",
   "summaries": [
     {
       "id": "res-dlr5l17n50645-2026-12-01",
@@ -114,6 +114,49 @@
       ],
       "sourceIds": [
         "src-an-ta-pionanr5l17bta0402"
+      ],
+      "origin": "redaction"
+    },
+    {
+      "id": "res-dlr5l17n53159-2026-12-07",
+      "text": {
+        "anDossier": "DLR5L17N53159"
+      },
+      "textVersion": {
+        "label": "Texte adopté par l'Assemblée nationale dans les conditions prévues à l'article 45, alinéa 3, de la Constitution (texte définitif)",
+        "refs": {
+          "anDocument": "PIONANR5L17BTA0392"
+        },
+        "date": "2026-12-07"
+      },
+      "object": "Le texte modifie le code de procédure pénale, le code pénal, le code de l'environnement et le code général de la propriété des personnes publiques pour modifier les règles de saisie, de restitution, de gestion et de confiscation des biens, les attributions de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et le délai de mise en paiement des mémoires de frais certifiés par l'autorité judiciaire.",
+      "provisions": [
+        "Prévoit la notification de la décision prise sur une demande de restitution au requérant en cas de rejet et aux parties intéressées en cas de restitution (article 41-4 du code de procédure pénale).",
+        "Complète le 5° de l'article 10-2 du code de procédure pénale par la mention de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués, dans les conditions définies à l'article 706-164, et prévoit que les officiers et agents de police judiciaire interrogent les parties civiles, au cours de l'enquête, sur les biens susceptibles de faire l'objet d'une peine complémentaire de confiscation dont elles auraient eu connaissance.",
+        "Permet au procureur de la République et au juge d'instruction, sous réserve des droits des tiers, d'ordonner la destruction de biens meubles saisis de faible valeur économique dont la conservation n'est plus nécessaire à la manifestation de la vérité, dans les cas énumérés par le texte ; un décret fixe les catégories de biens et, pour chacune, une valeur économique maximale qui ne peut excéder 1 500 euros ; le propriétaire obtient, à sa demande, une indemnité égale à la valeur estimée du bien au jour de sa saisie en cas de classement sans suite, de non-lieu, de relaxe ou d'acquittement ou lorsque la confiscation n'est pas prononcée, sauf décision de non-restitution.",
+        "Impose à l'officier de police judiciaire d'informer immédiatement le procureur de la République de la saisie d'un véhicule terrestre à moteur ; le procureur décide sans délai du maintien de la saisie ou de l'application du premier alinéa de l'article 41-4 ou de l'article 41-5 du code de procédure pénale.",
+        "Remplace, au troisième alinéa des articles 41-5 et 99-2 du code de procédure pénale, la mention des services de l'administration pénitentiaire par celle des services placés sous l'autorité du ministre de la justice, et celle des services placés sous l'autorité du ministre chargé du budget qui effectuent des missions de police judiciaire par celle des services de l'administration des douanes ; procède aux mêmes modifications dans le code général de la propriété des personnes publiques.",
+        "Rend les articles 99-2, 706-144 et 706-146 du code de procédure pénale applicables à la gestion des saisies réalisées sur le territoire de la République à la demande des autorités judiciaires étrangères.",
+        "Porte d'un mois à dix jours le délai prévu au troisième alinéa de l'article 41-4 du code de procédure pénale ; rend les décisions prises en application des articles 41-5 et 99-2 exécutoires par provision à compter du lendemain de l'expiration du délai de contestation, sauf, pour l'article 41-5, si le procureur de la République décide de suspendre leur exécution ; une demande de suspension de l'exécution provisoire, formée en même temps que la contestation, est jugée dans un délai de dix jours par le premier président de la cour d'appel ou le magistrat du siège qu'il désigne, par une ordonnance non susceptible de recours.",
+        "Remplace le mot « conseiller » par les mots « magistrat du siège de la cour d'appel » dans plusieurs articles du code de procédure pénale.",
+        "Prévoit que l'ordonnance de saisie de crypto-actifs mentionnés à l'article L. 54-10-1 du code monétaire et financier, à l'exclusion de ceux comportant une fonction d'anonymisation intégrée, emporte leur remise à l'Agence de gestion et de recouvrement des avoirs saisis et confisqués aux fins de vente avant jugement ; le produit de la vente est consigné et restitué au propriétaire, à sa demande, en cas d'infirmation de l'ordonnance, de non-lieu, de relaxe ou lorsque la confiscation n'est pas prononcée, sauf décision de non-restitution.",
+        "Permet au procureur de la République de faire publier un avis sur le site internet du ministère de la justice lorsqu'une condamnation par défaut à une peine complémentaire de confiscation, prononcée avec une peine de réclusion criminelle ou d'emprisonnement d'au moins trois ans, n'a pas pu être signifiée ; la signification est réputée faite lorsque l'intéressé fait connaître qu'il a pris connaissance de l'avis ou, à défaut, le quinzième jour suivant la publication s'il existe des raisons sérieuses de soupçonner qu'il s'est délibérément rendu introuvable ; la confiscation est alors confirmée par ordonnance motivée du président du tribunal judiciaire ou d'un magistrat du siège désigné par lui.",
+        "Insère les mots « ou égale » après le mot « supérieure » à la seconde phrase du premier alinéa de l'article 131-21 du code pénal et prévoit que la personne mentionnée au treizième alinéa de cet article est informée de la possibilité de se faire assister par un avocat.",
+        "Prévoit qu'une décision de non-restitution produit les mêmes effets qu'une décision de confiscation, étend plusieurs dispositions relatives à la non-restitution aux biens « y compris en valeur », permet certaines décisions d'office ou à la demande de la personne ayant des droits sur le bien, et ouvre au ministère public et à toute personne ayant des droits sur le bien l'appel du jugement qui refuse d'office la restitution.",
+        "Remplace la référence à la décision 2007/845/JAI du Conseil du 6 décembre 2007 par la directive (UE) 2024/1260 du 24 avril 2024 relative au recouvrement et à la confiscation d'avoirs ; fixe aux services désignés comme bureau de recouvrement des avoirs français un délai de sept jours pour transmettre les informations demandées par les bureaux des autres États membres, porté en cas d'urgence à huit heures pour les informations directement accessibles et à trois jours pour les autres, et à quatorze jours en cas de charge disproportionnée ; prévoit les motifs de refus de communication.",
+        "Permet aux services désignés comme bureau de recouvrement des avoirs d'ordonner, à la demande des autorités compétentes d'un État membre de l'Union européenne et en cas de risque imminent de disparition des biens, une mesure immédiate de gel d'une durée de sept jours ouvrables au plus.",
+        "Prévoit que la personne autre que la personne poursuivie qui dispose d'un droit de propriété sur un bien saisi est informée de la possibilité de se faire assister par un avocat pendant toute la durée de la procédure.",
+        "Crée une enquête post-sentencielle, soumise aux règles de l'enquête préliminaire, pour rechercher les biens, droits ou valeurs d'une personne définitivement condamnée à une peine de confiscation qui n'a pas pu être entièrement exécutée ; l'Agence de gestion et de recouvrement des avoirs saisis et confisqués peut saisir le procureur de la République afin qu'il l'ouvre ; la confiscation, en valeur, est confirmée par ordonnance motivée du président du tribunal judiciaire ou d'un magistrat du siège désigné par lui, susceptible de recours.",
+        "Crée au sein du casier judiciaire national automatisé un fichier des condamnations comportant une peine de confiscation non exécutée ou partiellement exécutée, accessible aux agents habilités de la police nationale, de la gendarmerie nationale, de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués, du service mentionné à l'article L. 561-23 du code monétaire et financier et des services fiscaux mentionnés à l'article 28-2 du code de procédure pénale, et dont les notaires sont destinataires dans le cadre de leurs obligations légales ; les modalités d'accès sont fixées par décret en Conseil d'État pris après avis de la Commission nationale de l'informatique et des libertés.",
+        "Impose à l'autorité requérante la mise en paiement de l'état ou du mémoire de frais dans un délai fixé par voie réglementaire à compter de sa certification par l'autorité judiciaire, sauf force majeure ou impossibilité technique, le retard de paiement faisant courir des intérêts moratoires ; ce délai ne peut excéder soixante jours jusqu'au 31 décembre 2027, quarante-cinq jours à compter du 1er janvier 2028 et trente jours à compter du 1er janvier 2029 (article 800 du code de procédure pénale).",
+        "Rend le code pénal et le code de procédure pénale, dans leur rédaction résultant de la loi, applicables en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna."
+      ],
+      "entryIntoForce": "Les I et II de l'article 12 entrent en vigueur à une date fixée par décret, et au plus tard six mois après la promulgation de la loi.",
+      "themeKeys": [
+        "sec"
+      ],
+      "sourceIds": [
+        "src-an-ta-pionanr5l17bta0392"
       ],
       "origin": "redaction"
     }

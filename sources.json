@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T06:08:00Z",
+  "updatedAt": "2026-12-24T06:40:00Z",
   "sources": {
     "src-lfi-2026-texte-adopte-an": {
       "title": "Loi de finances pour 2026 : texte adopté en lecture définitive par l'Assemblée nationale (PRJLANR5L17BTA0227)",
@@ -4913,6 +4913,26 @@
       "publishedOn": "2026-12-21",
       "retrievedAt": "2026-12-23T06:06:00Z",
       "licence": "Conditions de réutilisation du site elysee.fr non vérifiées",
+      "format": "html"
+    },
+    "src-jorf-arrete-2026-12-17-osp-clermont-ferrand-orly": {
+      "title": "Arrêté du 17 décembre 2026 imposant des obligations de service public sur les services aériens entre Clermont-Ferrand et Paris (Orly) (JORF n° 0299 du 23 décembre 2026), flux JORF de la DILA, fichier JORF_20261223-095133",
+      "publisher": "Direction de l'information légale et administrative (DILA)",
+      "kind": "journal-officiel",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261223-095133.tar.gz",
+      "publishedOn": "2026-12-23",
+      "retrievedAt": "2026-12-24T06:10:00Z",
+      "licence": "Licence Ouverte",
+      "format": "xml"
+    },
+    "src-an-ta-pionanr5l17bta0392": {
+      "title": "Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire : texte adopté n° 392 (texte définitif)",
+      "publisher": "Assemblée nationale",
+      "kind": "assemblee",
+      "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17BTA0392.html",
+      "publishedOn": "2026-12-07",
+      "retrievedAt": "2026-12-24T06:20:00Z",
+      "licence": "Licence Ouverte 1.0",
       "format": "html"
     }
   }
